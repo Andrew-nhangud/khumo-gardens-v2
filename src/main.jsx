@@ -5,7 +5,6 @@ import { Expriences } from "./Components/Expriences/Expriences.jsx";
 import { Gallery } from "./Components/Gallery/Gallery.jsx";
 import { Visit } from "./Components/Visit/Visit.jsx";
 import { Landing } from "./Components/Landing/Landing.jsx";
-
 import App from "./App.jsx";
 import { createBrowserRouter, RouterProvider } from "react-router-dom";
 
